@@ -19,12 +19,12 @@
   ],
   "readmeFilename": "README.md",
   "devDependencies": {
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.2",
     "grunt-jsbeautifier": "~0.2.0",
     "browserify": "~2.26.0",
-    "request": "~2.26.0",
-    "uglify-js": "~2.3.6",
-    "express": "~3.3.5",
+    "request": "~2.88.2",
+    "uglify-js": "~3.19.3",
+    "express": "~5.2.1",
     "webrtcsupport": "~0.5.0",
     "getusermedia": "~0.2.1",
     "getscreenmedia": "~0.2.1",
@@ -39,8 +39,8 @@
     "yetify": "~0.1.0",
     "getconfig": "0.0.5",
     "node-uuid": "~1.4.0",
-    "socket.io": "~0.9.16",
-    "mootools": "~1.4.5-2",
+    "socket.io": "~4.8.3",
+    "mootools": "~1.5.2",
     "process": "~0.5.1",
     "loggly": "~0.3.11",
     "util": "~0.4.9",
@@ -51,6 +51,6 @@
     "restler": "~2.0.1",
     "serialport": "~1.1.3",
     "node-nxt": "0.0.1",
-    "canvas": "~1.1.0"
+    "canvas": "~3.2.3"
   }
 }

@@ -7,7 +7,7 @@
     "node-gyp": ">=0.9.5",
     "serialport": "https://github.com/voodootikigod/node-serialport/tarball/master",
     "canvas": ">=0.12.0",
-    "mootools": "1.4.x",
+    "mootools": "1.5.x",
     "restler": "2.0.x",
     "streamlogger": "0.0.x",
     "loggly": "0.3.x",
